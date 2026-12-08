@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><%= profile.name %> — Profile Card</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="profile-card">
+      <div class="avatar"><%= profile.initials %></div>
+      <h2><%= profile.name %></h2>
+      <p class="bio"><%= profile.bio %></p>
+
+      <% if (profile.skills && profile.skills.length > 0) { %>
+        <div class="skills">
+          <% profile.skills.forEach((skill) => { %>
+            <span class="skill-badge"><%= skill %></span>
+          <% }) %>
+        </div>
+      <% } %>
+
+      <div class="social-links">
+        <% if (profile.githubUrl) { %>
+          <a href="<%= profile.githubUrl %>" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <% } %>
+        <% if (profile.linkedinUrl) { %>
+          <a href="<%= profile.linkedinUrl %>" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <% } %>
+      </div>
+    </div>
+
+    <a href="/" class="back-link">← Create Another Card</a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Profile Card Generator</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Create Profile Card</h1>
+    <form action="/generate" method="POST" class="profile-form">
+      <label for="name">Full Name *</label>
+      <input type="text" id="name" name="name" placeholder="e.g., Alex Morgan" required />
+
+      <label for="bio">Bio *</label>
+      <textarea id="bio" name="bio" rows="3" placeholder="Short introduction about yourself..." required></textarea>
+
+      <label for="skills">Skills (comma-separated)</label>
+      <input type="text" id="skills" name="skills" placeholder="e.g., Node.js, Express, MongoDB, UI Design" />
+
+      <label for="githubUrl">GitHub URL</label>
+      <input type="url" id="githubUrl" name="githubUrl" placeholder="https://github.com/username" />
+
+      <label for="linkedinUrl">LinkedIn URL</label>
+      <input type="url" id="linkedinUrl" name="linkedinUrl" placeholder="https://linkedin.com/in/username" />
+
+      <button type="submit">Generate Profile Card</button>
+    </form>
+  </div>
+</body>
+</html>
