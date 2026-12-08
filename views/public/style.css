@@ -136,3 +136,31 @@ button:hover {
 .profile-card .skill-badge {
   display: block;
 }
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.profile-form label,
+.profile-form input,
+.profile-form textarea,
+.profile-form button {
+  display: block;
+  width: 100%;
+}
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.profile-form label,
+.profile-form input,
+.profile-form textarea,
+.profile-form button {
+  display: block;
+  width: 100%;
+}
