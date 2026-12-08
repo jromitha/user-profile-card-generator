@@ -112,3 +112,27 @@ button:hover {
   display: inline-block;
   margin-top: 16px;
 }
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.profile-card .avatar,
+.profile-card h2,
+.profile-card .bio {
+  margin: 0;
+  display: block;
+}
+
+.profile-card .skills {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.profile-card .skill-badge {
+  display: block;
+}
